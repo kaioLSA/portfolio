@@ -9,6 +9,7 @@ import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
 import { featuredProjects, extraProjects, type Project } from "@/data/projects";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { SplitReveal } from "@/components/typography/SplitReveal";
+import { withBasePath } from "@/lib/utils/asset";
 
 const SEVERITY_COLOR: Record<string, string> = {
   Critical: "text-red-400 border-red-400/30 bg-red-400/10",
@@ -45,7 +46,7 @@ function CodeModal({
   }, []);
 
   if (loading && content === null && !err) {
-    fetch(file)
+    fetch(withBasePath(file))
       .then((r) => { if (!r.ok) throw new Error(); return r.text(); })
       .then((t) => { setContent(t); setLoading(false); })
       .catch(() => { setErr(true); setLoading(false); });
@@ -145,7 +146,7 @@ function ReportModal({ project, onClose }: { project: Project; onClose: () => vo
   }, []);
 
   if (loading && content === null && !err) {
-    fetch(project.reportFile!)
+    fetch(withBasePath(project.reportFile!))
       .then((r) => { if (!r.ok) throw new Error(); return r.text(); })
       .then((t) => { setContent(t); setLoading(false); })
       .catch(() => { setErr(true); setLoading(false); });
