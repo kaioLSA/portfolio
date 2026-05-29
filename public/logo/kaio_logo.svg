@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1850 576" width="1850" height="576"
+     font-family="Arial, Helvetica, sans-serif">
+
+  <!-- ===== FUNDO (transparente) — troque fill="none" por uma cor p/ reativar ===== -->
+  <rect id="fundo" x="0" y="0" width="1850" height="576" fill="none"/>
+
+  <!-- ===== SIMBOLO "K" — 5 formas independentes ===== -->
+  <g id="simbolo-K" fill="#ffffff">
+    <polygon id="forma-1" points="167,0 0,126 0,271 167,166"/>
+    <polygon id="forma-2" points="510,0 338,0 196,150 196,329"/>
+    <polygon id="forma-3" points="167,200 0,305 0,472 40,497 167,360"/>
+    <polygon id="forma-4" points="290,271 197,370 251,452 267,467 501,575"/>
+    <polygon id="forma-5" points="167,403 66,512 165,575 167,575"/>
+  </g>
+
+  <!-- ===== TEXTO DE CIMA ===== -->
+  <text id="texto-titulo" x="570" y="342"
+        font-size="202" fill="#ffffff">Kaio Laurindo</text>
+
+  <!-- ===== TEXTO DE BAIXO ===== -->
+  <text id="texto-subtitulo" x="583" y="450"
+        font-size="73" letter-spacing="44" fill="#ffffff">CYBER SECURITY</text>
+
+</svg>
