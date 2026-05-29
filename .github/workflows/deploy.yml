@@ -35,8 +35,6 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
         with:
-          # habilita o GitHub Pages automaticamente na primeira execução
-          enablement: true
           # deriva o basePath (ex.: /portfolio) a partir do nome do repositório
           static_site_generator: next
 
